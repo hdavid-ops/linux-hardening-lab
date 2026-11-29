@@ -1,0 +1,19 @@
+=== 1. LISTADO DE /srv/app_segura ===
+total 20
+drwxr-xr-x    4 root     root           110 Nov 28 19:24 .
+drwxr-xr-x    3 root     root            64 Dec  3  2025 ..
+-rw-r--r--    1 root     root            54 Nov 28 19:24 .nota_oculta
+drwxr-xr-x    2 root     root            60 Nov 28 19:24 config
+drwxr-xr-x    2 root     root            89 Nov 28 19:24 logs
+
+=== 2. CONTENIDO DE .nota_oculta ===
+REVISAR: db.env quedo legible para todos los usuarios
+
+=== 3. AUDITORIA ANTES DE HARDENING (PERMISOS 777) ===
+-rwxrwxrwx    1 root     root            41 Nov 28 19:24 /srv/app_segura/config/db.env
+
+=== 4. EVENTOS LOGIN_FAIL EN auth.log ===
+2026-11-27 LOGIN_FAIL user=root ip=192.168.1.50
+
+=== 5. VERIFICACION TRAS HARDENING (chmod 600) ===
+-rw-------    1 root     root            41 Nov 28 19:24 /srv/app_segura/config/db.env
