@@ -1,0 +1,18 @@
+=== 1. LISTADO DE /srv/app_segura ===
+total 20
+drwxr-xr-x    4 root     root           110 Nov 28 19:42 .
+drwxr-xr-x    3 root     root            64 May 29  2020 ..
+-rw-r--r--    1 root     root            54 Nov 28 19:42 .nota_oculta
+drwxr-xr-x    2 root     root            60 Nov 28 19:42 config
+drwxr-xr-x    2 root     root            62 Nov 28 19:42 logs
+
+=== 2. CONTENIDO DE .nota_oculta ===
+REVISAR: db.env quedo legible para todos los usuarios
+
+=== 3. AUDITORIA DE PERMISOS INSEGUROS (777) ===
+
+=== 4. EVENTOS LOGIN_FAIL EN auth.log ===
+2026-11-27 LOGIN_FAIL user=root ip=192.168.1.50
+
+=== 5. PERMISOS FINALES TRAS HARDENING (chmod 600) ===
+-rw-------    1 root     root            41 Nov 28 19:42 /srv/app_segura/config/db.env
